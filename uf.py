@@ -1,6 +1,5 @@
 from zeep import Client
 
-# URL do WSDL do Web Service do DataSUS
 WSDL_URL = 'http://paraiso.datasus.gov.br/cep/cep.asmx?WSDL'
 
 def obter_ufs():
